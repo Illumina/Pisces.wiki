@@ -29,5 +29,4 @@ CallSomaticVariants.exe -B \\path\to\my_S1.bam -g [D:\Genomes\Homo_sapiens\UCSC\
 |-r [Pisces4]|none|string|yes| run folder, where Pisces will go first to find the sample sheet. It uses the sample sheet to figure out which interval files and genome files go with which bam. In Pisces 5 the "-r" option is removed, because reliance on the sample sheet has been removed.|
 |-Report NoCalls|false|bool|yes-but talk to me|New feature, use with caution. Will report the fraction of total bases at the given loci that were not callable (number of Ns at that loci + number of bases with basecall quality less than the minimum filter setting) in the genotype field (NC tag). This gives a measure of how sub-sampled the bases were when the variant was called. Since basecalling can be biased and machine and cycle dependent, this can have a big impact on reported frequencies, especially for Amplicon data.|
 |-t|10|int|yes|By default, Pisces threads by sample. it will use up to the given number of threads. If you only have two samples, and you use -t 10, you will get the same performance as if -t 2.|
-
-
+|-q|100|int|yes|The maximum variant quality Q score|
