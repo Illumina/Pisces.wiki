@@ -196,4 +196,4 @@ Isas (formerly known as Isis) is our illumina secondary analysis software pipeli
 
 **Are Pisces and the illumina Somatic Variant Caller the same thing?**
 
-Yes. Technically, Pisces is the project name, and the main executable is CallSomaticVariants.
+Yes. Technically, Pisces is the project name, and the main executable was originally named CallSomaticVariants.
