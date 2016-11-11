@@ -7,7 +7,7 @@ This document describes the somatic variant caller, Pisces, and the logic used f
 
 Somatic variant calling is the effort to identify variants present at low frequency in the DNA sample.  Somatic variant calling is important in the context of cancer treatment.  Cancer is caused by an accumulation of mutations in DNA.  A DNA sample from a tumor is generally heterogenous, including some normal cells, some cells at an early stage of cancer progression (with fewer mutations), and some late-stage cells (with more mutations).  Because of this heterogeneity, when sequencing a tumor (e.g. from an FFPE sample), somatic mutations will often appear at a low frequency.  For example, a SNV might be seen in only 10% of the reads covering a given base. 
 
-The Illumina Somatic Variant Caller, known as Pisces, is available on the MiSeq, and is specifically designed for variant callling tumor-only (as opposed to tumor-normal paired samples).  Example workflows that use Pisces are TSCA (TrueSeq Custom Amplicon, or lately just called TrueSeq Amplicon), RasPanel and Amplicon DS.  The assays target loci of interest to cancer researchers.  MiSeq Reporter (MSR) processes the data and performs somatic variant calling instead of using a germline variant caller (such as GATK or starling). 
+The Illumina Somatic Variant Caller, known as Pisces, is available on the MiSeq, and is specifically designed for variant calllng tumor-only (as opposed to tumor-normal paired samples).  Example workflows that use Pisces are TSCA (TrueSeq Custom Amplicon, or lately just called TrueSeq Amplicon), RasPanel and Amplicon DS.  The assays target loci of interest to cancer researchers.  MiSeq Reporter (MSR) processes the data and performs somatic variant calling instead of using a germline variant caller (such as GATK or starling). 
 
 The goal of the somatic variant caller is to identify small somatic variants, while filtering for mismatches due to sequencing or sample preparation errors.  For each variant we note the reference and variant sequences (e.g. A to C SNV, or AG to A deletion), the frequency, and a q-score indicating our confidence that the variant is indeed present in the sample.  Variants are reported in .vcf format (a standard tab-delimited format for storing variant calls).  Variants can then be displayed in a variety of tools (including the MiSeq Reporter UI).
 
@@ -63,7 +63,7 @@ In the plot below, we show the probabilities of making specific observations, ac
 
 We assume a noise level of 1% (based on the Q20 base call filter).  To make our null-hypothesis as conservative as possible, we assume all our noise is occurring in the variant channel.*  If no variant is present and the signal is purely noise, we expect our observations to follow the distribution given by the blue line, peaking at 10 mismatches out of a depth of 1000.  In this manner, the blue line represents our null hypothesis.
 
-For simplicity, and to be conservative, the somatic variant caller only considers two alleles: reference and variant. Anyother calls are considered reference calls. For example, A/C/G/T counts of 100/10/1/1 for reference A are considered to be K = 10 variants out of N = 112 coverage. Under the null hypothesis, it is assumed that no variant is present and that any non-reference calls are due to noise. Given a Q20 base filter, the acceptable noise level is 1%. For simplicity, it is assumed that the expected number of nonreference calls due to noise should follow a Poisson distribution with a mean of ? = 0.01*N. The equation P = 1 - CDF(K -1, ?) represents the probability (P) of having K or more variant calls, where CDF is the cumulative distribution function of the Poisson distribution. P is the probability that no variant is present, given K or more observations. In this way, P is the theoretical false-positive rate, and this probability is converted to a Q-score with the maximum Q-score set to 100.
+For simplicity, and to be conservative, the somatic variant caller only considers two alleles: reference and variant. Anyother calls are considered reference calls. For example, A/C/G/T counts of 100/10/1/1 for reference A are considered to be K = 10 variants out of N = 112 coverage. Under the null hypothesis, it is assumed that no variant is present and that any non-reference calls are due to noise. Given a Q20 base filter, the acceptable noise level is 1%. For simplicity, it is assumed that the expected number of nonreference calls due to noise should follow a Poisson distribution with a mean of λ = 0.01*N. The equation P = 1 - CDF(K -1, λ) represents the probability (P) of having K or more variant calls, where CDF is the cumulative distribution function of the Poisson distribution. P is the probability that no variant is present, given K or more observations. In this way, P is the theoretical false-positive rate, and this probability is converted to a Q-score with the maximum Q-score set to 100.
 
 *It might seem more intuitive to evenly allocate expected noise the across the three non-reference channels; However, analysis has shown that noise is not evenly distributed across the channels, and is in fact heavily dependent on the reference and variant base types. Because of this, the more conservative null hypothesis is a better fit when using a flat noise model.
 
@@ -128,6 +128,10 @@ The following Isas sample sheet settings can be used to turn on/off somatic Qsco
 | variantcallerusesomaticqscorerecalibration   | bool  | off, most workflows  |
 | variantcallersomaticqscorerecalibrationthreshold  | int  | 3  | 
 
+# Similar Software at Illumina
+
+The TUNE workflow uses a version of starling for Tumor/Normal variant calling.
+
 # Validation
 
 As part of the TSCA release, Pisces was been internally validated against a legacy executable, detect.pl, and against a canonical dataset consisting of a series of cancer cell line dilutions at 100%, 10%, 5% 1% and 0%.
@@ -135,4 +139,7 @@ As part of the TSCA release, Pisces was been internally validated against a lega
 In follow on efforts, Pisces was been validated in 5% limit-of-detection studies for Amplicon DS and RasPanel, for specific panels of variants.
 
 Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. 
+
+
+
 
