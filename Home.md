@@ -59,7 +59,7 @@ Our P-values are calculated by modeling variant observation as a Poisson process
 
 In the plot below, we show the probabilities of making specific observations, according to our Poisson model.  The y axis is the probability. The x axis is the observed number of mismatches.  These particular plots were made assuming a coverage depth of 1000. (The peaks thin as coverage goes up.)  Each colored line assumes a different underlying variant frequency.  As shown below, for a 4% variant, the probability of observation peaks at 40 observations out of a depth of 1000.   For a 10% variant, the probability of observation peaks at 100 observations out of a depth of 1000.
 
-![alt text](https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/images/somatic_caller_resolution.png "Expected Observations")
+![alt text](https://github.com/Illumina/Pisces/blob/develop/images/somatic_caller_resolution.png "Expected Observations")
 
 We assume a noise level of 1% (based on the Q20 base call filter).  To make our null-hypothesis as conservative as possible, we assume all our noise is occurring in the variant channel.*  If no variant is present and the signal is purely noise, we expect our observations to follow the distribution given by the blue line, peaking at 10 mismatches out of a depth of 1000.  In this manner, the blue line represents our null hypothesis.
 
