@@ -1,7 +1,7 @@
 
 ## Example Variant Calling Pipeline:
 
-![](https://git.illumina.com/Bioinformatics/Pisces5/blob/release/Pisces_5_1_6/images/5.1.6_pipeline.jpg)
+![](../blob/release/Pisces_5_1_6/images/5.1.6_pipeline.jpg)
 
 ## Components:
 
