@@ -12,6 +12,7 @@
 * [Stitcher 5.1.6 Design Document](Stitcher-5.1.6-Design-Document)
 * [VQR 5.1.6 Design Document](VQR-5.1.6-Design-Document)
 * [Suggested Pipeline Configuration 5.1.6](Suggested-Pipeline-Configuration-5.1.6)
+* [Pisces Suite 5.1.6 Known Issues and Limitations](Pisces-Suite-5.1.6-Known-Issues-and-Limitations)
 
 # 5.1.3 
 
