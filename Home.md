@@ -1,6 +1,4 @@
 
-# Introduction
-
 This document describes the variant caller, Pisces, and the logic used for detecting variants.
 
 # Overview
