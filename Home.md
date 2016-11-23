@@ -5,7 +5,7 @@ Pisces is a small variant calling application, tuned for amplicons and enrichmen
 
  * Pisces - Calls small variants
 
- * Scylla - Detects multiple nucleotide variants (MNVs) in a given sample and phases the variants though complex regions
+ * Scylla - Detects multiple nucleotide variants (MNVs) in a given sample and phases the variants in complex regions into sub populations
 
  * VariantQualityRecalibration - Recalibrates the variant quality scores (Q scores) if the particular variants are over represented
 
