@@ -2,7 +2,7 @@
 ## Example Variant Calling Pipeline:
 
 (Image coming soon!)
-![](../blob/release/Pisces_5_1_6/images/5.1.6_pipeline.jpg)
+![](../blob/master/images/5.1.6_pipeline.jpg)
 
 ## Components:
 
