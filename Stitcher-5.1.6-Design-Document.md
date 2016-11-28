@@ -500,17 +500,11 @@ Merged reads shall inherit the following from the Read1 of the pair:
 
 They shall inherit the following from the component reads:
 
-*   Read position - based on the minimum of the start positions of the component reads
-*   Map quality - based on the maximum of the map qualities of the component reads
-*   IsDuplex - set to true if either component read IsDuplex <span style="color: rgb(255,0,0);">* Note: duplex tag data is not preserved in merged reads in this version.</span>
+* Read position - based on the minimum of the start positions of the component reads
+* Map quality - based on the maximum of the map qualities of the component reads
+* IsDuplex - set to true if either component read IsDuplex Note: duplex tag data is not preserved in merged reads in this version.
 
-They shall be assigned the following as a result of stitching:
-
-*   Read sequence
-*   Qualities
-*   CIGAR
-*   New tags:
-    *   XD: Cigar Directions
+They shall be assigned the following as a result of stitching: Read sequence, Qualities, CIGAR, New tags - XD (Cigar Directions).
 
 Unless otherwise explicitly mentioned above, all existing tags will be removed from the component reads in the merged read, as it would be unclear how to fairly and consistently reconcile tags from the two component reads.
 
