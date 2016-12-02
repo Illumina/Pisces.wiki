@@ -135,4 +135,6 @@ In follow on efforts, Pisces was been validated in 5% limit-of-detection studies
 
 Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. 
 
+# Support
 
+pisces@illumina.com
