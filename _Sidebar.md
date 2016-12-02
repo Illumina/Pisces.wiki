@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
+* [Pisces Team Members](Team-Members)
 
 # 5.1.6 
 
