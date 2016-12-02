@@ -1,5 +1,5 @@
 ### Dev Team
-|<img src="https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/images/people/Tamsen.jpg" width="100">|<img src="https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/images/people/Gwenn.jpg" width="100">|<img src="https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/images/people/Yu.jpg" width="100">|
+|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Tamsen.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Gwenn.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Yu.jpg" width="100">|
 |:---:|:---:|:---:
 |[Tamsen Dunn](https://www.linkedin.com/in/tamsen-dunn-7340145)|[Gwenn Berry](https://www.linkedin.com/in/gwenn-berry-43071939)|[Yu Jiang](https://www.linkedin.com/in/yu-jiang-87a06b3a)|
 |Project Lead |Lead Developer|Developer|
