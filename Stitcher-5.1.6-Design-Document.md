@@ -1076,3 +1076,5 @@ The Stitcher is not multi-threaded by sample. Its expected that the calling pip
 The Stitcher does not include indexing or sorting the output bam. This may be done with Samtools.  
 
 The Stitcher expects that input bams are sorted and indexed.
+
+The Stitcher is not able to correctly process BAMs which have basecall quality scores of >46 (this is highly unlikely to occur, but may happen in the case of some kind of basecall quality post-processing). This limitation is due to the fact that Stitcher sums basecall qualities for agreeing overlapping bases between R1 and R2. The Phred formatting used in BAM quality score encoding does not support values over 93, so having a quality score of >46 in both agreeing bases would lead to invalid BAM quality encoding.
