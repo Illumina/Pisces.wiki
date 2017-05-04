@@ -18,5 +18,5 @@
 # 5.1.3 
 
 * [Pisces 5.1.3 Design Document](Pisces-5.1.3-Design-Document)
-* [Pisces 5.1.3 Supported Options](Pisces-5.1.3-Supported-options)
+* [Pisces 5.1.3 Supported Options](Pisces-5.1.3-Arguments)
 
