@@ -5,6 +5,16 @@
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
 * [Pisces Team Members](Team-Members)
 
+# 5.2.0 
+
+* [Pisces 5.2.0 Design Document](Pisces-5.2.0-Design-Document)
+* [Pisces 5.2.0 Supported Options](Pisces-5.2.0-Supported-Options)
+* [Scylla 5.2.0 Design Document](Scylla-5.2.0-Design-Document)
+* [Stitcher 5.2.0 Design Document](Stitcher-5.2.0-Design-Document)
+* [VQR 5.2.0 Design Document](VQR-5.2.0-Design-Document)
+* [Suggested Pipeline Configuration 5.2.0](Suggested-Pipeline-Configuration-5.2.0)
+* [Pisces Suite 5.2.0 Known Issues and Limitations](Pisces-Suite-5.2.0-Known-Issues-and-Limitations)
+
 # 5.1.6 
 
 * [Pisces 5.1.6 Design Document](Pisces-5.1.6-Design-Document)
