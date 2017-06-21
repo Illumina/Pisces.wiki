@@ -193,6 +193,10 @@ The Stitcher does not do any form of indel realignment.
 
 The Stitcher does not implement its own PCR duplicate detection algorithms, and as such is subject to errors made upstream in in the detection of PCR duplicates. (This is known to happen in the case of low-frequency variants and shot gun sequencing) Stitcher.exe optionally filters duplicates, when marked in the bam by an upstream duplicate-marking tool. The stitcher presumes if one read is a duplicate, so is its mate. (ie, if one read in a pair is a duplicate, both reads are considered duplicates.) This should always be true biologically, but is not a requirement of the mark duplicate tool.
 
-The Stitcher is not multi-threaded. Its expected that the calling pipeline will handle this, submitting 1 job per bam.
 
-The Stitcher does not include indexing or sorting the output bam. This may be done with Samtools. BAMs fed to Pisces and Stitcher.exe should always be sorted and then indexed.
+The Stitcher is not multi-threaded, by default. Its expected that the calling pipeline will handle this, submitting 1 job per bam. By default, the Stitcher does not include indexing or sorting the output bam. This may be done with Samtools.
+In multi-threaded mode,the stitcher shall sort but not index the bams.  The multi-threaded sort and samtools sort do not necessarily result in identical read orders when several reads have the same sort position. For unique output (ie, for test purposes) a unix sort may be performed. 
+
+The Stitcher does not include indexing of the output bam. This may be done with Samtools.
+ 
+BAMs fed to Pisces and Stitcher.exe should always be sorted and then indexed.
