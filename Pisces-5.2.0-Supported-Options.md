@@ -64,7 +64,8 @@ Parameter Category
 |ReportNoCalls|Boolean|FALSE|Whether or not to report fraction no calls in the vcf.|:sparkle:|:wrench:`parameter`
 |ReportRcCounts|Boolean|FALSE|Debug option. When BAM files contain X1 and X2 tags, output read counts for duplex-stitched, duplex-nonstitched, simplex-stitched, and simplex-nonstitched.|:warning:|:wrench:`parameter`
 |RMxNFilter|Integer,Integer (or set to FALSE to turn off)|5,9|Filters out indels, when the insertion or deletion is bookended by an exact match (of length <=M) for the repeat element in a region of >= N repeats of the element. SDS for details. Value must be bool or M,N format|:warning:|:mask:`filter`
-|SBFilter, MaxAcceptableStrandBiasFilter|Float|0.5|Threshold for strand bias filter. Must be greater than 0.|:sparkle:|:mask:`filter`
+|SBFilter, MaxAcceptableStrandBiasFilter|Float|0.5|Threshold for strand bias filter.
+IE, ForwardBias and ReverseBias must be less than this value. See SDS for calculation details.. Must be greater than 0. Note that the SB reported in the vcf is log scaled: StrandBias reported to vcf = 10 * Log10 Max( ForwardBias, ReverseBias )|:sparkle:|:mask:`filter`
 |SBModel|String|Extended|Strand bias model. Must be ‘poisson’ or ‘extended’.|:sparkle:|:wrench:`parameter`
 |t,MaxNumThreads|Integer|10|Maximum number of threads. Must be 1 or greater.|:sparkle:|:wrench:`parameter`
 |ThreadByChr|Boolean|FALSE|Whether or not to parallel process by chromosome. Might require the -Mono argument on some cluster configurations.|:warning:|:wrench:`parameter`
