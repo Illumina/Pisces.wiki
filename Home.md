@@ -91,7 +91,7 @@ Any variants found by the algorithms described previously are reported to the ou
 
 Additional filtering is deliberately left to third-party software.  When PISCES is used in conjunction with ISAS, this post-processing is applied by the Pisces wrapper,  during the variant calling step.  Such filters might be overlap, repeat, or additional qscore and strand bias filtering.
 
-#Input Files
+# Input Files
 
 Pisces requires one or more BAM files as input or a parent BAM folder.  These BAM files are assumed to be sorted, i.e. alignment reads should be sorted by mapped reference position.  This assumption allows Pisces to process BAMs in one pass without a large memory footprint.  Most standard aligners produce sorted BAM files.  Positions in BAM files are expected to use 0-based coordinate system.
 
