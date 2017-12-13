@@ -1,6 +1,7 @@
 # General
 
-* [Home](Home)
+* [Home](Home)* 
+* [ReadMe](https://github.com/Illumina/Pisces/blob/develop/README.md)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
 * [Pisces Team Members](Team-Members)
