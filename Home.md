@@ -9,6 +9,9 @@ Pisces is a small variant calling application, tuned for amplicons and enrichmen
 
  * VariantQualityRecalibration - Recalibrates the variant quality scores (Q scores) if the particular variants are over represented
 
+Information on how to build and run Pisces is here: 
+[ReadMe](https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/README.md)
+
 # Introduction
 
 Pisces is a variant calling application, tuned for amplicons and enrichment panels. By default, it calls low frequency somatic variants, but it also supports germline calling. Somatic variant calling is the effort to identify variants present at low frequency in the DNA sample.  Somatic variant calling is important in the context of cancer treatment.  Cancer is caused by an accumulation of mutations in DNA.  A DNA sample from a tumor is generally heterogeneous, including some normal cells, some cells at an early stage of cancer progression (with fewer mutations), and some late-stage cells (with more mutations).  Because of this heterogeneity, when sequencing a tumor (e.g. from an FFPE sample), somatic mutations will often appear at a low frequency.  For example, a SNV might be seen in only 10% of the reads covering a given base. 
