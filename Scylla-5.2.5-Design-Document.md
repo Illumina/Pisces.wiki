@@ -185,5 +185,3 @@ Variants are detected by examining the CIGAR strings in the BAM file and compari
 Scylla cannot discover any variants that were not in the original gVCF
 
 Scylla cannot reclassify variants that were originally aligned as insertions or deletions to MNVs or SNVs, or visa versa.
-
-This release of Scylla has an open bug where it cannot properly process input gVCFs with MNVs. Ie, Pisces should be configured to have MNV calling turned off, if Scylla is to be used afterwards. 
