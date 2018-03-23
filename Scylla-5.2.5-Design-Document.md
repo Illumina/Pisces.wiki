@@ -184,4 +184,4 @@ Variants are detected by examining the CIGAR strings in the BAM file and compari
 
 Scylla cannot discover any variants that were not in the original gVCF
 
-Scylla cannot reclassify variants that were originally aligned as insertions or deletions to MNVs or SNVs, or visa versa.
+Scylla cannot do the job of an indel realigner. For example, a common error mode of aligners is that true indels at the end of a read get incorrectly converted to false positive SNPs. (For example, a 2 base insertion, A-> ACG, where the true (sequenced) allele is A[CG]AGAG and the reference might be AAGAG ) gets incorrectly classified by the aligner as C->A SNP.) This is an example of a case Scylla  cannot rescue, because SNP fed into Scylla is itself in error.
