@@ -24,6 +24,10 @@ Each candidate MNV that is detected is processed and output as an independent ca
    chr12	25380276	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
    chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
 
+### Example somatic/uncrushed gVCF output:
+
+    chr6 31084942 . GCTT G 100 PASS DP=532 GT:GQ:AD:DP:VF:NL:SB 1/2:100:262:532:0.49:20:-100.0000
+
 ### Glossary
 [Pisces Glossary](https://git.illumina.com/Bioinformatics/Pisces5/wiki/Glossary)
 
