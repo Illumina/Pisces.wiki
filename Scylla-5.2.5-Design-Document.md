@@ -10,6 +10,20 @@ Variants are detected by examining the CIGAR strings in the BAM file and compari
 
 Each candidate MNV that is detected is processed and output as an independent call.  By default, similar to Pisces, each variant will be output on a separate gVCF line.  In other words, multi-allelic variants, such as A->T/C, will be represented as two separate variants, A->T and A->C, on separate lines, but for the same position. They will be genotyped independently.   If "crucshvcf" output format is selected, the results will be output in standard gvcf format, with one line per genomic loci.  Scylla supports two ploidy choices: somatic or diploid. If diploid is selected, the user should choose the "crushvcf" formatted output. Output format details are in the Pisces vcf spec document.
 
+### Example gVCF output **without** Scylla:
+
+chr12	25380274	C	GA	PASS	GT:GQ:AD:DP:VF:NL:SB
+chr12	25380275	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
+chr12	25380276	T	C	PASS	GT:GQ:AD:DP:VF:NL:SB
+chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
+
+### Example gVCF output **with** Scylla::
+
+chr12	25380274	CTT	GATC	PASS	GT:GQ:AD:DP:VF:NL:SB
+chr12	25380275	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
+chr12	25380276	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
+chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
+
 ### Glossary
 [Pisces Glossary](https://git.illumina.com/Bioinformatics/Pisces5/wiki/Glossary)
 
