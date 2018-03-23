@@ -12,17 +12,17 @@ Each candidate MNV that is detected is processed and output as an independent ca
 
 ### Example gVCF output **without** Scylla:
 
-chr12	25380274	C	GA	PASS	GT:GQ:AD:DP:VF:NL:SB
-chr12	25380275	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
-chr12	25380276	T	C	PASS	GT:GQ:AD:DP:VF:NL:SB
-chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380274	C	GA	PASS	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380275	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380276	T	C	PASS	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
 
 ### Example gVCF output **with** Scylla::
 
-chr12	25380274	CTT	GATC	PASS	GT:GQ:AD:DP:VF:NL:SB
-chr12	25380275	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
-chr12	25380276	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
-chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380274	CTT	GATC	PASS	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380275	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380276	T	.	PASS	GT:GQ:AD:DP:VF:NL:SB
+   chr12	25380277	G	A	q30	GT:GQ:AD:DP:VF:NL:SB
 
 ### Glossary
 [Pisces Glossary](https://git.illumina.com/Bioinformatics/Pisces5/wiki/Glossary)
