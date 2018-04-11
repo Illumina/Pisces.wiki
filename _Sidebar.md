@@ -6,6 +6,9 @@
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
 * [Pisces Team Members](Team-Members)
 
+# 5.2.7
+ _forthcoming_
+
 # 5.2.5
 * [Pisces 5.2.5 Design Document](Pisces-5.2.5-Design-Document)
 * [Pisces 5.2.5 Supported Options](Pisces-5.2.5-Supported-Options)
