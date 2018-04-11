@@ -50,7 +50,6 @@ Parameter Category
 |MaxGQ,MaxGenotypeQScore|Integer|100|Upper bound  for genotype Q score. Must be 0 or greater.|:sparkle:|:wrench:`parameter`
 |MaxMNVLength|Integer|3|Maximum length for MNVs. Must be between 1 and 1000.|:sparkle:|:wrench:`parameter`
 |MinGQ, MinGenotypeQScore|Integer|0|Lower bound for genotype Q score calculation. Must be 0 or greater.|:sparkle:|:wrench:`parameter`
-|Mono|String|None|Explicit path to mono. When -ThreadingByChr on the linux cluster, mono might not be detectable on every node as an environment variable, or the preset mono might not be the same version called by the user at the command line. If you are plagued by mono issues, use this to explicitly set the mono path.|:warning:|:wrench:`parameter`
 |NL, NoiseLevelForQModel|Integer|Same value as minimum basecall quality|By default, the noise level is taken to be the minimum basecall quality used, but it can be overridden here.  The noise level is then fed into the variant Q score algorithms to determine the change of a false positive. Must be 0 or greater|:warning:|:wrench:`parameter`
 |NoiseModel|String|Flat|'window' or 'flat'.  If 'flat' is selected, the same noise level will be assumed for all loci when calculating the variant call Q score. By default, this is q20. If 'window' is selected, the average noise level in a window around the variant will be calculated based on local base call Q scores. (The window size is currently hard coded to 1). In practice, we have found keeping the applied noise level coupled to the minimum basecall quality to be the most effective.|:sparkle:|:wrench:`parameter`
 |OutputSBFiles|Boolean|FALSE|Whether or not to output strand bias calculation files.|:sparkle:|:wrench:`parameter`
@@ -61,10 +60,10 @@ Parameter Category
 |MaxVQ,MaxVariantQScore|Integer|100|Upper bound for variant qscore calculation. Must be greater than 0.  Must be greater than or equal to MinimumVariantQscore.|:sparkle:|:wrench:`parameter`
 |ReportNoCalls|Boolean|FALSE|Whether or not to report fraction no calls in the vcf.|:sparkle:|:wrench:`parameter`
 |ReportRcCounts|Boolean|FALSE|Debug option. When BAM files contain X1 and X2 tags, output read counts for duplex-stitched, duplex-nonstitched, simplex-stitched, and simplex-nonstitched.|:warning:|:wrench:`parameter`
-|RMxNFilter|Integer,Integer (or set to FALSE to turn off)|5,9|Filters out indels, when the insertion or deletion is bookended by an exact match (of length <=M) for the repeat element in a region of >= N repeats of the element. SDS for details. Value must be bool or M,N format|:warning:|:mask:`filter`
+|RMxNFilter|Integer,Integer (or set to FALSE to turn off)|5,9,0.20|Filters out indels, when the insertion or deletion is bookended by an exact match (of length <=M) for the repeat element in a region of >= N repeats of the element. SDS for details. Value must be bool or M,N,F format. Default, kicks in for 20% VF and below. Raise to 35% if needed.|:warning:|:mask:`filter`
 |SBFilter, MaxAcceptableStrandBiasFilter|Float|0.5|Threshold for strand bias filter. Must be greater than 0.|:sparkle:|:mask:`filter`
 |SBModel|String|Extended|Strand bias model. Must be ‘poisson’ or ‘extended’.|:sparkle:|:wrench:`parameter`
 |t,MaxNumThreads|Integer|10|Maximum number of threads. Must be 1 or greater.|:sparkle:|:wrench:`parameter`
-|ThreadByChr|Boolean|FALSE|Whether or not to parallel process by chromosome. Might require the -Mono argument on some cluster configurations.|:warning:|:wrench:`parameter`
+|ThreadByChr|Boolean|FALSE|Whether or not to parallel process by chromosome.|:warning:|:wrench:`parameter`
 |TrimMnvPriors|Boolean|FALSE|Whether or not to trim preceding base from MNVs in priors file.  COSMIC convention is to include preceeding base for MNV, which is NOT the Pisces convention. So, if you are using -collapse true and -priorsFile /mypriorsfile.vcf and your file defies Pisces MNV convention you need this.|:warning:|:wrench:`parameter`
 
