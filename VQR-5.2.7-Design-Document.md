@@ -2,9 +2,9 @@
 
 The Variant Quality Recalibration tool (VQR) is a command line tool used to post-process gVCF files. VQR recalibrates the variant quality scores (Q scores) given to variants within a sample, simply based on if the particular variants are over represented in the given sample.  This tool was specifically developed to facilitate the filtering of FFPE artifacts on highly degraded samples, but is not limited to these types of signature events. VQR self-discovers which types of variants are over represented, and may be used to filter out a range of system artifacts or upstream sample issues.  VQR requires a (g)VCF as input, and outputs an adjusted (g)VCF, where variant Q scores have been downgraded accordingly.
 
-Pisces VQR works for vcf and genome.vcf input files. It does NOT currently work on crushed/diploid input, because this is not an identified use case for VQR.
+Pisces VQR works for vcf and genome.vcf input files. It is not currently recommended for crushed/diploid input, because this is not an identified use case for VQR.
 
-Annecdotally, Pisces VQR seems to also work on Strelka vcfs.
+Anecdotally, Pisces VQR seems to work on Strelka vcfs.
 
 ### Glossary
 [Pisces Glossary](https://git.illumina.com/Bioinformatics/Pisces5/wiki/Glossary)
