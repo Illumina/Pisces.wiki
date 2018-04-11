@@ -4,7 +4,7 @@ dotnet Pisces.dll -BamPaths \\path\to\my_S1.bam,\\path\to\my_S2.bam -g \Genomes\
 
 **Notes:**
 
-Arguments are now capitalization invariant. Some arguments from 5.1.5 are no longer supported.
+Arguments are now capitalization invariant.
 
 **Key To Icons In The Table Below:**
 
@@ -60,7 +60,7 @@ Parameter Category
 |MaxVQ,MaxVariantQScore|Integer|100|Upper bound for variant qscore calculation. Must be greater than 0.  Must be greater than or equal to MinimumVariantQscore.|:sparkle:|:wrench:`parameter`
 |ReportNoCalls|Boolean|FALSE|Whether or not to report fraction no calls in the vcf.|:sparkle:|:wrench:`parameter`
 |ReportRcCounts|Boolean|FALSE|Debug option. When BAM files contain X1 and X2 tags, output read counts for duplex-stitched, duplex-nonstitched, simplex-stitched, and simplex-nonstitched.|:warning:|:wrench:`parameter`
-|RMxNFilter|Integer,Integer (or set to FALSE to turn off)|5,9,0.20|Filters out indels, when the insertion or deletion is bookended by an exact match (of length <=M) for the repeat element in a region of >= N repeats of the element. SDS for details. Value must be bool or M,N,F format. Default, kicks in for 20% VF and below. Raise to 35% if needed.|:warning:|:mask:`filter`
+|RMxNFilter|Integer,Integer,Float (or set to FALSE to turn off)|5,9,0.20|Filters out indels, when the insertion or deletion is bookended by an exact match (of length <=M) for the repeat element in a region of >= N repeats of the element. SDS for details. Value must be bool or M,N,F format. Default, kicks in for 20% VF and below. Raise to 35% if needed.|:warning:|:mask:`filter`
 |SBFilter, MaxAcceptableStrandBiasFilter|Float|0.5|Threshold for strand bias filter. Must be greater than 0.|:sparkle:|:mask:`filter`
 |SBModel|String|Extended|Strand bias model. Must be ‘poisson’ or ‘extended’.|:sparkle:|:wrench:`parameter`
 |t,MaxNumThreads|Integer|10|Maximum number of threads. Must be 1 or greater.|:sparkle:|:wrench:`parameter`
