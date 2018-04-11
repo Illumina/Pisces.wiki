@@ -25,9 +25,8 @@ Parameter Category
 |Argument|Type|Default|Description|Safe?|Category
 | --- | --- | --- | --- | --- | --- 
 |MinVariantQScore | Integer|20|Minimum variant quality score  needed to emit variant.|:sparkle: | :no_entry_sign:`omits variant` |
-|B, Bam, BamPaths |String|None|File path(s) for input bam(s).  This can be a single value or comma-separated list of multiple file paths.|:white_check_mark:| :baggage_claim:`input` |
+|B, Bam, BamPaths |String|None|File path(s) for input bam(s).  This can be a single value or comma-separated list of multiple file paths. If a single directory is input, all bams in the directory will be processed.|:white_check_mark:| :baggage_claim:`input` |
 |MinBaseCallQuality, MinBQ | Integer|20|Minimum basecall quality for a base to contribute to variant calling. Note that as well as filtering base calls, this also drives Pisces internal noise model. (ie, if all bases are Q20 and above, Pisces has believes that the noise rate is 1/100, and uses that to drive decisions)	Must be between 0 and 50.|:white_check_mark: | :wrench:`parameter` |
-|BAMFolder |String|None|Parent BAM Folder. Must be provided if –B, i.e BAMPath(s). is not specified.|:white_check_mark: |:baggage_claim:`input`|
 |c, MinDepth, MinDP|Integer|10| Minimum coverage allowed. (variant will be omitted or converted to a nocall if in gVCF mode)|:sparkle:|:no_entry_sign:`omits variant`|
 |CallMNVs|Boolean|FALSE|Whether or not to call MNVs.|:sparkle:|:wrench:`parameter`
 |ChrFilter|String|None|Debug option to variant call just the specified chromosome|:sparkle:|:wrench:`parameter`|
@@ -60,7 +59,6 @@ Parameter Category
 |Ploidy|String|'somatic'|Available ploidy models are 'somatic' or 'diploid' .  The ploidy model one input to determining the genotype of a variant. Note: '-CrushVcf true' should be used with this option to get the germline-standard formatted vcf, where co-located alleles show up on the same vcf line.|:sparkle:|:wrench:`parameter`
 |PriorsPath|String|None|Path to vcf file containing known variants, used with -collapse to preferentially reconcile variants|:warning:|:wrench:`parameter`
 |MaxVQ,MaxVariantQScore|Integer|100|Upper bound for variant qscore calculation. Must be greater than 0.  Must be greater than or equal to MinimumVariantQscore.|:sparkle:|:wrench:`parameter`
-|RepeatFilter|Integer|None, off|Filters out indels, when the insertion or deletion is an exact match for the repeat element in a region of N repeats of the element. See the SDS for details. Should between 0 and 10|:sparkle:|:mask:`filter`
 |ReportNoCalls|Boolean|FALSE|Whether or not to report fraction no calls in the vcf.|:sparkle:|:wrench:`parameter`
 |ReportRcCounts|Boolean|FALSE|Debug option. When BAM files contain X1 and X2 tags, output read counts for duplex-stitched, duplex-nonstitched, simplex-stitched, and simplex-nonstitched.|:warning:|:wrench:`parameter`
 |RMxNFilter|Integer,Integer (or set to FALSE to turn off)|5,9|Filters out indels, when the insertion or deletion is bookended by an exact match (of length <=M) for the repeat element in a region of >= N repeats of the element. SDS for details. Value must be bool or M,N format|:warning:|:mask:`filter`
