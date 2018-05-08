@@ -107,7 +107,7 @@ Scylla outputs allele calls in the form of a somatic-formatted gVCF file, with t
 
 The Scylla application is essentially a pipeline program, with the flow shown in the diagram below.
 
-![](https://git.illumina.com/Bioinformatics/Pisces5/blob/release/Pisces_5_1_6/images/ScyllaFlow.png)
+![](https://github.com/Illumina/Pisces/blob/master/images/ScyllaFlow.png)
 
 ## Neighborhood Creation
 
@@ -121,13 +121,13 @@ For each neighborhood, all the reads that overlap its variant sites are extracte
 
 We call theses variant-compressed reads 'veads'. After compression, many reads that used to be slightly different, for example at positions we are not interested in, now look identical across the positions of interest. This effectively reduces noise and bandwidth.
 
-![](https://git.illumina.com/Bioinformatics/Pisces5/blob/release/Pisces_5_1_6/images/ScyllaVeads.png)
+![](https://github.com/Illumina/Pisces/blob/master/images/ScyllaVeads.png)
 
 ## VeadGroup Creation
 
 Since many veads are identical across the positions of interest, we collapse them into a singe vead with a multiplier.  This is called a veadgroup. At this point, 1000 different reads originally in a neighborhood  may have collapsed down to two distinct veadgroups, and the clustering problem has become trivial.
 
-![](https://git.illumina.com/Bioinformatics/Pisces5/blob/release/Pisces_5_1_6/images/ScyllaVeadGroups.png)
+![](https://github.com/Illumina/Pisces/blob/master/imagesScyllaVeadGroups.png)
 
 ## Clustering
 
