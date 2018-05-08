@@ -22,34 +22,14 @@ Format: dotnet VennVcf.dll [-options]
 Example: dotnet VennVcf.dll -if [A.genome.vcf,B.genome.vcf] -o outdir -consensus myConsensus2.gvcf
 
 
-Argument
+**Pisces Argument Table:**
 
-Name
+|Argument|Type|Default|Description|Safe?|Category
+| --- | --- | --- | --- | --- | --- 
+|-if| string|none|File path for input vcfs, ie,[A.genome.vcf,B.genome.vcf]|:sparkle: | :baggage_claim:`input` |
+|-o,-out |string|none|output directory|:white_check_mark:| :baggage_claim:`output` |
 
-Type
 
-Default value
-
-Description
-
--if
-
-string
-
-none
-
-File path for input vcfs, ie,
-
-[A.genome.vcf,B.genome.vcf]
-
--o,-out	
-string
-
-none
-
-output directory
-
-SDS-5
 
 VennVcf shall accept the optional command line arguments listed below.
 
