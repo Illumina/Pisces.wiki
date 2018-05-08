@@ -1,43 +1,26 @@
 ## Overview
 VennVcf is a tool to sort the different variants from two input (g)vcf files into five output vcf files. Given input files A.gvcf and B.gvcf, VennVcf will return AnotB.vcf, AandB.vcf,BnotA.vcf, BandA.vcf, and (if configured) a consensus.vcf.
 
- [insert pic here]
-
 The consensus vcf may be used to gain confident calls for a set of replicates, or for AmpliconDS (to get the consensus variants between the forward and the reverse-complement probe pool generated vcfs.) 
 
 If vcfA is a tumor sample and vcfB is a normal sample, the AnotB.vcf will be the somatic variants, and the consensus variants would be the cleaned germline variants.
 
 If you use VennVcf to generate tumor normal (T/N) results, we suggest using Pisces in somatic mode to create vcfA and in germline mode to create vcfB.
 
- 
-
 VennVcf is depicted in a cartoon below. 
 
+ [insert pic here]
 
 ## Configuration
 VennVcf supports configuration of parameters so that its behavior can be fine tuned depending on the application context.
 
  
-
-SDS ID
-
-Specification
-
-SDS-1
-
 VennVcf shall accept command line arguments as a whitespace-separated list of name and value pairs.  For example:
 
-Format: VennVcf.exe [-options]
+Format: dotnet VennVcf.dll [-options]
 
-Example: VennVcf.exe -if [A.genome.vcf,B.genome.vcf] -o outdir -consensus myConsensus2.gvcf
+Example: dotnet VennVcf.dll -if [A.genome.vcf,B.genome.vcf] -o outdir -consensus myConsensus2.gvcf
 
-SDS-2	If an invalid command is given, VennVcf shall exit with an error message describing the failed argument, the reason for failure, and the list of valid commands.
-SDS-3	VennVcf command line shall be capitalization invariant. not yet implemented.
-SDS-4
-
-VennVcf shall require the command line arguments listed below.
-
- 
 
 Argument
 
