@@ -10,6 +10,7 @@ If you use VennVcf to generate tumor normal (T/N) results, we suggest using Pisc
 VennVcf is depicted in a cartoon below. 
 
  [insert pic here]
+https://github.com/Illumina/Pisces/blob/master/images/VennVcf.jpg
 
 ## Configuration
 VennVcf supports configuration of parameters so that its behavior can be fine tuned depending on the application context.
