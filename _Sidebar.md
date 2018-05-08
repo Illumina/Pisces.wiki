@@ -12,6 +12,7 @@
 * [Scylla 5.2.7 Design Document](Scylla-5.2.7-Design-Document)
 * [Stitcher 5.2.7 Design Document](Stitcher-5.2.7-Design-Document)
 * [VQR 5.2.7 Design Document](VQR-5.2.7-Design-Document)
+* [VennVcf 5.2.7 Design Document](VennVcf-5.2.7-Design-Document)
 * [Pisces Tools 5.2.7](Pisces-Tools-5.2.7)
 * [Suggested Pipeline Configuration 5.2.7](Suggested-Pipeline-Configuration-5.2.7)
 
