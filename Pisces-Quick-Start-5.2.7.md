@@ -17,7 +17,7 @@ Somatic and germline settings below were used in the paper above. The ultra low 
 * Ultra low freq: 
 -bam {Bams} -g {genome folder} -OutFolder {outfolder} -MinVF 0.0005 -SSFilter false -MinBQ 65 -MaxVQ 100 -MinDepthFilter 500 -MinVQ 0 -VQFilter 20 -ReportNoCalls True -CallMNVs False -RMxNFilter 5,9,0.35 -MinDepth 5 -ReportRcCounts True -threadbychr true
 
-* Hi Speed: (To get results on a exome / WGS bam fast as possible)
+* High Speed: (To get results on a exome / WGS bam fast as possible)
 -bam {Bams} -CallMNVs false -g {genome folder} -gVCF false -OutFolder {outfolder} -ThreadByChr True
 
 
