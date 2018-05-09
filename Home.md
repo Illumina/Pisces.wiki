@@ -132,7 +132,10 @@ The TUNE workflow uses a version of starling for Tumor/Normal variant calling.
 
 # Validation
 
-As part of the TSA release, Pisces was been internally validated against a legacy executable, detect.pl, and against a canonical dataset consisting of a series of cancer cell line dilutions at 100%, 10%, 5% 1% and 0%.
+Recent preprint giving accuracy results for Somatic (down to 1%) and Germline:
+https://www.biorxiv.org/content/early/2018/04/16/291641
+
+As part of the TSA release, Pisces has also been internally validated against a legacy executable, detect.pl, and against a canonical dataset consisting of a series of cancer cell line dilutions at 100%, 10%, 5% 1% and 0%.
 
 In follow on efforts, Pisces has been validated in 5% limit-of-detection studies for Amplicon DS, for specific panels of variants.
 
