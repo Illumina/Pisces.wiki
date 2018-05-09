@@ -6,7 +6,7 @@ https://www.biorxiv.org/content/early/2018/04/16/291641
 [https://basespace.illumina.com/s/6vuFN2Cn0Ems](https://basespace.illumina.com/s/6vuFN2Cn0Ems)
 
 ## Suggested configuration
-(settings used in the paper)
+Somatic and germline settings below were used in the paper above.
 
 Somatic:
 -bam {Bams} -CallMNVs false -g {genome folder} -gVCF false -i {interval file} -OutFolder {outfolder} -RMxNFilter 5,9,0.35
@@ -14,5 +14,10 @@ Somatic:
 Germline: 
 -bam {Bams} -CallMNVs false -crushvcf true -g {genome folder} -gVCF false -i {interval file} -ploidy diploid -OutFolder {outfolder} -RMxNFilter 5,9,0.35
 
-Ultra low freq
+Ultra low freq:
+-bam {Bams} -g {genome folder} -OutFolder {outfolder} -MinVF 0.0005 -SSFilter false -MinBQ 65 -MaxVQ 100 -MinDepthFilter 500 -MinVQ 0 -VQFilter 20 -ReportNoCalls True -CallMNVs False -RMxNFilter 5,9,0.35 -MinDepth 5 -ReportRcCounts True -threadbychr true
+
+Hi Speed: (To get results on a exome / WGS bam fast as possible)
+-bam {Bams} -CallMNVs false -g {genome folder} -gVCF false -OutFolder {outfolder} -ThreadByChr True
+
 
