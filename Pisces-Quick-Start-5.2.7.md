@@ -6,7 +6,7 @@ https://www.biorxiv.org/content/early/2018/04/16/291641
 [https://basespace.illumina.com/s/6vuFN2Cn0Ems](https://basespace.illumina.com/s/6vuFN2Cn0Ems)
 
 ## Suggested configuration
-Somatic and germline settings below were used in the paper above. The ultra low freq command is typically used with a UMI-collapsed BAM, and is included with the caveat that although this will find your variants, it will also call a lot of noise, so further filtering is suggested.
+Somatic and germline Pisces settings below were used in the paper above. The ultra low freq command is typically used with a UMI-collapsed BAM, and is included with the caveat that although this will find your variants, it will also call a lot of noise, so further filtering is suggested.
 
 * Somatic:
 -bam {Bams} -CallMNVs false -g {genome folder} -gVCF false -i {interval file} -OutFolder {outfolder} -RMxNFilter 5,9,0.35
