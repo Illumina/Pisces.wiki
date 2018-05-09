@@ -12,3 +12,6 @@
 |Pisces|variant calling|yes|yes|use -ThreadByChr for faster performance but greater memory hit. Use qsub on the cluster, works fine with UMIs or for catching variants < 0.01%, so long as the data quality supports this and Pisces is properly configured.|
 |Q Score Recalibration| Downgrade Q score for poor samples|yes|no|Run before or after scylla. Somatic calling is quite sensitive to sample degradation, germline calling less so. Gets rid of a lot of false positives if the samples has a lot of FFPE or oxidative damage that otherwise would dominate the variant calls.|
 |Scylla|long range phasing|yes|yes|Default configuration works well with somatic. Special germline settings: ploidy=diploid, crushvcf=true, dist=5;must load the same bam that pisces does. Ie, if Pisces acts on a stitched or re-aligned bam, then so should Scylla,Turn off upstream MNV calling by Pisces. |
+
+## Settings:
+[https://github.com/Illumina/Pisces/wiki/Pisces-Quick-Start-5.2.7](https://github.com/Illumina/Pisces/wiki/Pisces-Quick-Start-5.2.7)
