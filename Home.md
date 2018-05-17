@@ -1,7 +1,7 @@
 
 Pisces is a small variant calling application, tuned for amplicons and enrichment panels. By default, it calls low frequency somatic variants, but it also supports germline calling. Pisces is a "software suite" that has several executables:
 
- * Stitcher - Stitches two paired-end reads together into a single read
+ * Stitcher - Stitches two paired reads together into a single read
 
  * Pisces - Calls small variants
 
