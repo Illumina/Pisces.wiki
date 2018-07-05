@@ -47,5 +47,3 @@ Running the docker image will set up the analysis software, and copy over the an
 
 ### 4) Run the analysis
 Inside the docker container, run run_analysis.sh script. This script will generate the Pisces vcfs and the Hap.py / Som.py .csv files that give the precision and recall results, by sample.
-
-With some minor path changes to suit your directory structure, this analysis script [run_analysis.sh]( https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/docker/ExamplePiscesPaperAnalysis/run_analysis.sh) can be run locally on any windows or linux machine.
