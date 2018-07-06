@@ -35,7 +35,7 @@ Download the required data (genome, bam files, and truth data) to the host machi
 
 (b) Download [Hap.py v0.3.10]( https://github.com/Illumina/hap.py/releases/tag/v0.3.10 )
 
-(c) Replace the Hap.py docker file with the docker file located here: [Docker image to rerun Pisces Paper analysis]( https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/docker/ExamplePiscesPaperAnalysis/Dockerfile ). This new Dockerfile fixes some issues with the standard Hap.py install, and installs Pisces on top of Hap.py. Copy [run_analysis.sh]( https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/docker/ExamplePiscesPaperAnalysis/run_analysis.sh) into the same folder.
+(c) Replace the Hap.py docker file with the docker file located here: [Docker image to rerun Pisces Paper analysis]( https://github.com/Illumina/Pisces/blob/master/docker/ExamplePiscesPaperAnalysis/Dockerfile ). This new Dockerfile fixes some issues with the standard Hap.py install, and installs Pisces on top of Hap.py. Copy [run_analysis.sh]( https://github.com/Illumina/Pisces/blob/master/docker/ExamplePiscesPaperAnalysis/run_analysis.sh) into the same folder.
 
 d) build Docker image
 > docker build -t pisces .
@@ -43,7 +43,7 @@ d) build Docker image
 ### 3) Run Docker with the host data folder mounted at /data
 > docker run -it --mount type=bind,source=[YourHostDataDir]/,target=/data pisces /bin/bash
 
-Running the docker image will set up the analysis software, and copy over the analysis script [run_analysis.sh]( https://git.illumina.com/Bioinformatics/Pisces5/blob/develop/docker/ExamplePiscesPaperAnalysis/run_analysis.sh ).
+Running the docker image will set up the analysis software, and copy over the analysis script [run_analysis.sh]( https://github.com/Illumina/Pisces/blob/master/docker/ExamplePiscesPaperAnalysis/run_analysis.sh).
 
 ### 4) Run the analysis
 Inside the docker container, run run_analysis.sh script. This script will generate the Pisces vcfs and the Hap.py / Som.py .csv files that give the precision and recall results, by sample.
