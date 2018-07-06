@@ -20,7 +20,7 @@ Somatic and germline Pisces settings below were used for the Amplicon data in th
 * High Speed: (To get results on a exome / WGS bam fast as possible)
 -bam {Bam} -CallMNVs false -g {genome folder} -gVCF false -OutFolder {outfolder} -ThreadByChr True
 
-Please note that exact syntax might change, version to version. So it is best to get the version-specific commands directly from the command line help, or from the version-specific wiki page.
+Please note that exact syntax might change, version to version. The version-specific commands are directly from the command line help, or from the version-specific wiki page ie, https://github.com/Illumina/Pisces/wiki/Pisces-5.2.7-Supported-Options.
 
 ## Docker Files
 https://github.com/Illumina/Pisces/tree/master/docker
