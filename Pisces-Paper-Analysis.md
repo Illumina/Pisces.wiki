@@ -37,7 +37,7 @@ Download the required data (genome, bam files, and truth data) to the host machi
 
 (c) Replace the Hap.py docker file with the docker file located here: [Docker image to rerun Pisces Paper analysis]( https://github.com/Illumina/Pisces/blob/master/docker/ExamplePiscesPaperAnalysis/Dockerfile ). This new Dockerfile fixes some issues with the standard Hap.py install, and installs Pisces on top of Hap.py. Copy [run_analysis.sh]( https://github.com/Illumina/Pisces/blob/master/docker/ExamplePiscesPaperAnalysis/run_analysis.sh) into the same folder.
 
-d) build Docker image
+d) build the Docker image
 > docker build -t pisces .
 
 ### 3) Run Docker with the host data folder mounted at /data
