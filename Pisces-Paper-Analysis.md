@@ -1,4 +1,4 @@
-This webpage details how to recreate the Pisces results from ["Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data"](https://www.biorxiv.org/content/early/2018/04/16/291641). The instructions are given using Docker, but they can easily be adapted to a local install. Your host machine will need a TB of space.
+This webpage details how to recreate the Pisces results from ["Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data"](https://www.biorxiv.org/content/early/2018/04/16/291641). The instructions are given using Docker, but they can easily be adapted to a local install. Your host machine will need a TB of space.  ( If you want to skip Docker and run locally, you can use this analysis script as a guide and just change the directories as needed: [run_analysis.sh]( https://github.com/Illumina/Pisces/blob/master/docker/ExamplePiscesPaperAnalysis/run_analysis.sh) )
 
 ### 1) Download the data
 Download the required data (genome, bam files, and truth data) to the host machine, with the following directory structure. All .gz files should be unzipped.
