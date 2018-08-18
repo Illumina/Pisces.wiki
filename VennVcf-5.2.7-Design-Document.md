@@ -87,4 +87,7 @@ F ) If we end up with multiple NOCALL calls for the same loci, different variant
 
 *The "1%" and "2.6%" mentioned above are configurable. The 1% in the description below, assumes that the original vcfs gave a variant a pass if had a frequency >=1%.,and that the VennVcf.exe frequency threshold was set to filter recalled consensus variants that had a frequency > 2.6%.
 
- 
+
+### Limitations
+
+This tool was developed for a specific product where the chr listed in the vcf follow the pattern "chr1, chr2... chrM" . The current implementation is unfortunately limited such that if the chr are "1, 2.." or "frog" or "mydecoy.L" etc, the ordering algorithm will complain.  A cheap work around is to rename your chr to fit the pattern. We will fix this limitation in future releases.
