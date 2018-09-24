@@ -6,6 +6,18 @@
 * [Pisces Release Notes (official builds)](Pisces-Release-Notes-(official-builds))
 * [Pisces Team Members](Team-Members)
 
+
+# 5.2.9
+* [Pisces 5.2.9 Quick Start](Pisces-Quick-Start-5.2.9)
+* [Pisces 5.2.9 Design Document](Pisces-5.2.9-Design-Document)
+* [Pisces 5.2.9 Supported Options](Pisces-5.2.9-Supported-Options)
+* [Scylla 5.2.9 Design Document](Scylla-5.2.9-Design-Document)
+* [Stitcher 5.2.9 Design Document](Stitcher-5.2.9-Design-Document)
+* [VQR 5.2.9 Design Document](VQR-5.2.9-Design-Document)
+* [VennVcf 5.2.9 Design Document](VennVcf-5.2.9-Design-Document)
+* [Pisces Tools 5.2.9](Pisces-Tools-5.2.9)
+* [Suggested Pipeline Configuration 5.2.9](Suggested-Pipeline-Configuration-5.2.9)
+
 # 5.2.7
 * [Pisces 5.2.7 Quick Start](Pisces-Quick-Start-5.2.7)
 * [Pisces 5.2.7 Design Document](Pisces-5.2.7-Design-Document)
