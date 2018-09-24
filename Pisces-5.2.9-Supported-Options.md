@@ -1,6 +1,6 @@
 **Example command line call:**
 
-dotnet Pisces.dll -BamPaths \\path\to\my_S1.bam,\\path\to\my_S2.bam -g \Genomes\Homo_sapiens\UCSC\hg19\Sequence\WholeGenomeFASTA 
+dotnet Pisces.dll -bam \\path\to\my_S1.bam,\\path\to\my_S2.bam -g \Genomes\Homo_sapiens\UCSC\hg19\Sequence\WholeGenomeFASTA 
 
 **Notes:**
 
@@ -25,7 +25,7 @@ Parameter Category
 |Argument|Type|Default|Description|Safe?|Category
 | --- | --- | --- | --- | --- | --- 
 |MinVariantQScore | Integer|20|Minimum variant quality score  needed to emit variant.|:sparkle: | :no_entry_sign:`omits variant` |
-|B, Bam, BamPaths |String|None|File path(s) for input bam(s).  This can be a single value or comma-separated list of multiple file paths. If a single directory is input, all bams in the directory will be processed.|:white_check_mark:| :baggage_claim:`input` |
+|bam |String|None|File path(s) for input bam(s).  This can be a single value or comma-separated list of multiple file paths. If a single directory is input, all bams in the directory will be processed.|:white_check_mark:| :baggage_claim:`input` |
 |MinBaseCallQuality, MinBQ | Integer|20|Minimum basecall quality for a base to contribute to variant calling. Note that as well as filtering base calls, this also drives Pisces internal noise model. (ie, if all bases are Q20 and above, Pisces has believes that the noise rate is 1/100, and uses that to drive decisions)	Must be between 0 and 50.|:white_check_mark: | :wrench:`parameter` |
 |c, MinDepth, MinDP|Integer|10| Minimum coverage allowed. (variant will be omitted or converted to a nocall if in gVCF mode)|:sparkle:|:no_entry_sign:`omits variant`|
 |CallMNVs|Boolean|FALSE|Whether or not to call MNVs.|:sparkle:|:wrench:`parameter`
