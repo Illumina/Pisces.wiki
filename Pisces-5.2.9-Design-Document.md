@@ -409,6 +409,8 @@ If the Diploid Ploidy model is selected: (-ploidy diploid)
 |1/1|Homozygous Alternate Allele| Variant frequency is >= minimum threshold "B"  
 |1/2|Heterozygous, with two Alternate Alleles| The top two variant frequencies combined are >= the minimum threshold "C", together, and are each  >= minimum threshold "A" alone. Be default, C is 80%.
 
+In germline (diploid) mode, mitochondrial (chrM) regions will be treat as heteroplasmic rather than diploid, with somatic style representation. No special treatment is given to allosomes such as chrX and chrY, unless gender is specified (see Gender option). 
+
 **Parallelization**
 
 By default, BAMs are processed in parallel for efficiency, up to the maximum number of threads configured.  If desired, Pisces can be configured to parallelize by chromosome as well.  In this case, chromosomes within a given BAM will be processed in parallel.  This is to support whole genome sequencing applications where there is one very large BAM containing full coverage of the genome.
@@ -432,5 +434,3 @@ The genotype field for the forced allele depends on the other (called) allele ge
 |* / *| If the 'true' call is a variant other than the forced-report query.
 
 All forced alleles will have the filter "ForcedReport" added, unless the allele would be called successfully (PASS) without being forced.
-
-In germline mode, mitochondrial (chrM) regions will be treat as heteroplasmic, with somatic style representation. No special treatment is given to allosomes such as chrX and chrY, unless gender is specified (see Gender option).
