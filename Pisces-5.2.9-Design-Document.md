@@ -433,4 +433,4 @@ The genotype field for the forced allele depends on the other (called) allele ge
 
 All forced alleles will have the filter "ForcedReport" added, unless the allele would be called successfully (PASS) without being forced.
 
-In germline mode, mitochondrial (chrM) regions will be treat as heteroplasmic, with somatic style representation. No special treatment is given to allosomes such as chrX and chrY, unless gender is specified.
+In germline mode, mitochondrial (chrM) regions will be treat as heteroplasmic, with somatic style representation. No special treatment is given to allosomes such as chrX and chrY, unless gender is specified (see Gender option).
