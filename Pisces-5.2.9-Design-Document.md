@@ -2,7 +2,8 @@
 
 Pisces as a rapid, robust, versatile and accurate variant caller. Pisces runs on linux or windows. It will run on germline or tumor-only somatic samples, and search for SNVs, MNVs, and small indels. It takes in .bams and generates .vcf or .gvcf files. It is included with the Illumina MiSeqReporter pipeline and various BaseSpace workflows. The caller can also be run as a standalone program. 
 
-In accordance with best software practices, both for development and evaluation, Pisces is deliberately limited in its scope to variant calling. It does not do any BAM pre-processing, or any VCF-post processing.  However, best clinical practices are very different from best software development practices.  For the best analytic results, the variant calling pipeline should include much greater complexity.  This is discussed in https://git.illumina.com/Bioinformatics/Pisces5/wiki/Suggested-Pipeline-Configuration-5.2.9 .
+In accordance with best software practices, both for development and evaluation, Pisces is deliberately limited in its scope to variant calling. It does not do any BAM pre-processing, or any VCF-post processing.  However, best clinical practices are very different from best software development practices.  For the best analytic results, the variant calling pipeline should include much greater complexity.  This is discussed in 
+https://github.com/Illumina/Pisces/wiki/Suggested-Pipeline-Configuration-5.2.9 .
 
 Variants are detected by examining the CIGAR strings in the BAM file and comparing read sequences to the reference sequence.  Pisces does not perform any re-alignment.  Because of this approach, Pisces is dependent on the preferences of the upstream aligner in representing complex variants.
 
