@@ -9,10 +9,10 @@ Pisces is a small variant calling application, tuned for amplicons and enrichmen
 
  * VariantQualityRecalibration - Recalibrates the variant quality scores (Q scores) if the particular variants are over represented
 
-Information on how to build and run Pisces is here: 
+Information on how to build and run Pisces is here:  
 [ReadMe](https://github.com/Illumina/Pisces/blob/develop/README.md) , [Example command lines](https://github.com/Illumina/Pisces/wiki/Pisces-Quick-Start-5.2.7)
 
-Pisces publication:
+Pisces publication: 
 [Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty849/5124278)
 
 # Introduction
