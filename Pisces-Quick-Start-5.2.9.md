@@ -1,6 +1,8 @@
 
-## Recent preprint
-https://www.biorxiv.org/content/early/2018/04/16/291641
+## Recent publication
+[Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty849/5124278)
+
+# Introduction
 
 ## Data used in paper
 [https://basespace.illumina.com/s/6vuFN2Cn0Ems](https://basespace.illumina.com/s/6vuFN2Cn0Ems)
