@@ -5,7 +5,7 @@ The consensus vcf may be used to gain confident calls for a set of replicates, o
 
 If vcfA is a tumor sample and vcfB is a normal sample, the AnotB.vcf will be the somatic variants, and the consensus variants would be the cleaned germline variants.
 
-If you use VennVcf to generate tumor normal (T/N) results, we suggest using Pisces in somatic mode to create vcfA and in germline mode to create vcfB.
+If you use VennVcf to generate tumor normal (T/N) results, we suggest using Pisces in somatic mode (on a somatic bam) to create vcfA and in germline mode (on a clean normal bam) to create vcfB.
 
 VennVcf is depicted in a cartoon below. 
 
