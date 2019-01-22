@@ -133,12 +133,15 @@ The TUNE workflow uses a version of starling for Tumor/Normal variant calling.
 
 # Validation
 
-Recent preprint giving accuracy results for Somatic (down to 1%) and Germline:
-https://www.biorxiv.org/content/early/2018/04/16/291641
+[Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty849/5124278)
 
-As part of the TSA release, Pisces has also been internally validated against a legacy executable, detect.pl, and against a canonical dataset consisting of a series of cancer cell line dilutions at 100%, 10%, 5% 1% and 0%.
+Pisces on Praxis:
 
-In follow on efforts, Pisces has been validated in 5% limit-of-detection studies for Amplicon DS, for specific panels of variants.
+The "SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)" includes PPA / NPA stats for specific the Praxis product, for which Pisces is the variant caller:
+(https://www.accessdata.fda.gov/cdrh_docs/pdf16/p160038b.pdf)
+
+Variant detection analysis on FFPE solid tumors using Illumina’s Praxis™ Oncology Panel 15*.
+(http://ascopubs.org/doi/abs/10.1200/JCO.2016.34.15_suppl.e23151)
 
 Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. 
 
