@@ -27,7 +27,7 @@ Note that patients will also have normal germline variants in their genome, whic
 
 The Amplicon-DS workflow uses paired samples with a forward/reverse paired probe pool design.  Both samples are cancer samples.  These samples have a complimentary library prep, such that FFPE artifacts occur in one sample and not the other.  True variants show up in both pools. This consensus-building method screens out FFPE artifacts that often saturate old cancer samples.
 
-Pisces processes every sample individually, and the paired information is handled by post processing.
+Pisces processes every sample individually, and the paired information is handled by post processing. 
 
 # Variant calling logic
 
