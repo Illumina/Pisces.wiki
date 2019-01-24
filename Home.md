@@ -139,7 +139,7 @@ Pisces on Praxis: [The "SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)" ](https
 
 Journal of Clinical Oncology: [Variant detection analysis on FFPE solid tumors using Illumina’s Praxis™ Oncology Panel 15.](http://ascopubs.org/doi/abs/10.1200/JCO.2016.34.15_suppl.e23151)
 
-Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. I can't post the data b/c of the proprietary nature of the variants
+Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. 
 
 # Support
 
