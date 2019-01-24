@@ -133,13 +133,15 @@ The TUNE workflow uses a version of starling for Tumor/Normal variant calling.
 
 # Validation
 
-Bioinformatics: [Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty849/5124278)
+Bioinformatics: [Pisces: An Accurate and Versatile Variant Caller for Somatic and Germline Next-Generation Sequencing Data](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty849/5124278). There is a docker image in this repo to pull down the BAMs, truth data, assessment tools used. 
 
-Pisces on Praxis: [The "SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)" for Praxis includes PPA / NPA stats, for which Pisces is the variant caller](https://www.accessdata.fda.gov/cdrh_docs/pdf16/p160038b.pdf)
+Pisces on Praxis: [The "SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)" ](https://www.accessdata.fda.gov/cdrh_docs/pdf16/p160038b.pdf) for Praxis includes PPA / NPA stats, for which Pisces is the variant caller.*
 
-Journal of Clinical Oncology: [Variant detection analysis on FFPE solid tumors using Illumina’s Praxis™ Oncology Panel 15.](http://ascopubs.org/doi/abs/10.1200/JCO.2016.34.15_suppl.e23151)
+Journal of Clinical Oncology: [Variant detection analysis on FFPE solid tumors using Illumina’s Praxis™ Oncology Panel 15.](http://ascopubs.org/doi/abs/10.1200/JCO.2016.34.15_suppl.e23151)*
 
-Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. 
+Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and deletions < 25 base pairs, suggest overall sensitivity and specificity in the high 90s. I can't post the data b/c of the proprietary nature of the variants*
+
+*Our Pisces team was not involved these assessments.
 
 # Support
 
