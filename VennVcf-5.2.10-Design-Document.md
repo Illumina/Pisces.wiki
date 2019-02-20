@@ -90,4 +90,4 @@ F ) If we end up with multiple NOCALL calls for the same loci, different variant
 
 ### Limitations
 
-This tool was developed for a specific product where the chr listed in the vcf follow the pattern "chr1, chr2... chrM" . The current implementation is unfortunately limited such that if the chr are "1, 2.." or "frog" or "mydecoy.L" etc, the ordering algorithm will complain.  A cheap work around is to rename your chr to fit the pattern. We will fix this limitation in future releases.
+This tool was developed for a specific product where the chr listed in the vcf follow the pattern "chr1, chr2... chrM" . The 5.2.9 version is unfortunately limited such that if the chr are "1, 2.." or "frog" or "mydecoy.L" etc, the ordering algorithm will complain.  5.2.10 fixes this issue.
