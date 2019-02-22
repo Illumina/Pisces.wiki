@@ -37,8 +37,11 @@ Optionally, the user can specify genomic regions of interest for which Pisces sh
 
 The interval file format is follows, with no header: 
 
+
 chr1{tab}40558134{tab}40558234
+
 chr1{tab}40756542{tab}40756542
+
 ..
 
 
