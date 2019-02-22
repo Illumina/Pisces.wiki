@@ -35,6 +35,13 @@ For performance, Pisces requires each BAM file to have an accompanying BAI index
 It also requires a reference genome for each BAM file. 
 Optionally, the user can specify genomic regions of interest for which Pisces should produce allele calls.  This is done by providing Picard-style interval files.  This format lists intervals defined as a chromosome, and start and end positions, inclusive.  Positions in interval files are expected to use a 1-based coordinate system.  Picard is a common, industry standard tool.
 
+The interval file format is follows, with no header: 
+
+chr1{tab}40558134{tab}40558234
+chr1{tab}40756542{tab}40756542
+..
+
+
 |SDS ID|Specification
 | --- | --- |
 | SDS-4 | Pisces shall require at least one and at most 96 sorted BAM file(s) as input or a BAM folder location.
