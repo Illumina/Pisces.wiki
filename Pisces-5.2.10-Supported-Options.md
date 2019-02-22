@@ -68,3 +68,4 @@ Parameter Category
 |t,MaxNumThreads|Integer|10|Maximum number of threads. Must be 1 or greater.|:sparkle:|:wrench:`parameter`
 |ThreadByChr|Boolean|FALSE|Whether or not to parallel process by chromosome.|:warning:|:wrench:`parameter`
 |TrimMnvPriors|Boolean|FALSE|Whether or not to trim preceding base from MNVs in priors file.  COSMIC convention is to include preceeding base for MNV, which is NOT the Pisces convention. So, if you are using -collapse true and -priorsFile /mypriorsfile.vcf and your file defies Pisces MNV convention you need this.|:warning:|:wrench:`parameter`
+|UseStitchedXD|Boolean|FALSE|Whether or not expect an XD (stitched direction tag) from a Gemini bam. Turn it ON if you are using Gemini and it is doing stitching.|:sparkle:|:wrench:`parameter`
