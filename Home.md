@@ -143,4 +143,13 @@ Simulations on a range of COSMIC variants, including SNVs, MNVs, insertions and 
 
 # Support
 
-pisces@illumina.com
+
+# Support
+techsupport@illumina.com
+
+If you are using Pisces, feel free to introduce yourself!
+[Tamsen Dunn](https://www.linkedin.com/in/tamsen-dunn-7340145) and
+[Gwenn Berry](https://www.linkedin.com/in/gwenn-berry-43071939)
+
+
+
