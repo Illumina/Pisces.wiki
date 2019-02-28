@@ -1,7 +1,7 @@
 
 ## Example Variant Calling Pipeline:
 
-![](https://github.com/Illumina/Pisces/tree/master/images/5.1.6_pipeline.jpg)
+
 
 ## Components:
 
