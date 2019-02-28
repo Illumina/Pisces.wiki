@@ -71,7 +71,9 @@ AdaptiveGT reads in the allele depths and total depths at each locus, and fits a
 As can be seen from the distribution, there are roughly three binomial populations with p = 0.01, 0.5, and 1.  The exact means of each population of found via the expectation-maximization (EM) algorithm, optimizing for the binomial mixture model.  Then, using each mean and prior distribution (which is the number of loci belonging to each component divided by the total number of loci), we can calculate a posterior probability for each locus belonging to each distribution.  The posterior probability is calculated from the following equation:
 
 <p align="center">
+
 ![](https://github.com/Illumina/Pisces/blob/master/images/AdaptiveGtEquation.svg)
+
 </p>
 
 P(x|theta) is the likelihood of observing that locus and P(theta) is the prior probability (estimated in the way specified above).  P(x), or the normalizing factor, is calculated by summing the numerator of all possible categories (3, or 4, as explained below). 
