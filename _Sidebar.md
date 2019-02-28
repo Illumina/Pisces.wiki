@@ -17,7 +17,7 @@
 * [Gemini 5.2.10 Design Document](Gemini-5.2.10-Design-Document)
 * [AdaptiveGenotyper 5.2.10 Design Document](AdaptiveGenotyper-5.2.10-Design-Document)
 * [Pisces Tools 5.2.10](Pisces-Tools-5.2.10)
-* [Suggested Pipeline Configuration 5.2.10](Suggested Pipeline Configuration 5.2.10)
+* [Suggested Pipeline Configuration 5.2.10](Suggested-Pipeline-Configuration-5.2.10)
 
 # 5.2.9
 * [Pisces 5.2.9 Quick Start](Pisces-Quick-Start-5.2.9)
