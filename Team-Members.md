@@ -2,7 +2,7 @@
 
 |Project Lead |Lead Developer|Developer|Developer|
 | --- | --- |--- | --- |
-|[Tamsen Dunn](https://www.linkedin.com/in/tamsen-dunn-7340145)|[Gwenn Berry](https://www.linkedin.com/in/gwenn-berry-43071939)|[Yu Jiang](https://www.linkedin.com/in/yu-jiang-87a06b3a)| Sidney Kuo |
+|[Tamsen Dunn](https://www.linkedin.com/in/tamsen-dunn-7340145)|[Gwenn Berry](https://www.linkedin.com/in/gwenn-berry-43071939)|[Yu Jiang](https://www.linkedin.com/in/yu-jiang-87a06b3a)| [Sidney Kuo](https://www.linkedin.com/in/sidney-kuo-9a114094)|
 
 
 ### Test Team
