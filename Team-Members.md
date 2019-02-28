@@ -1,8 +1,8 @@
 ### Dev Team
-|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Tamsen.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Gwenn.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Yu.jpg" width="100">|
-|:---:|:---:|:---:
-|[Tamsen Dunn](https://www.linkedin.com/in/tamsen-dunn-7340145)|[Gwenn Berry](https://www.linkedin.com/in/gwenn-berry-43071939)|[Yu Jiang](https://www.linkedin.com/in/yu-jiang-87a06b3a)|
-|Project Lead |Lead Developer|Developer|
+|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Tamsen.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Gwenn.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Yu.jpg" width="100">| |
+|:---:|:---:|:---:|:---:
+|[Tamsen Dunn](https://www.linkedin.com/in/tamsen-dunn-7340145)|[Gwenn Berry](https://www.linkedin.com/in/gwenn-berry-43071939)|[Yu Jiang](https://www.linkedin.com/in/yu-jiang-87a06b3a)| Sidney Kuo |
+|Project Lead |Lead Developer|Developer|Developer|
 
 ### Test Team
 |<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Julien.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Serena.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Dorothea.jpg" width="100">|<img src="https://github.com/Illumina/Pisces/blob/master/images/people/Li.jpg" width="100">|
