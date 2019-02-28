@@ -96,19 +96,21 @@ Categorization of genotypes on the Halo dataset seems achieve similar accuracy a
 
 **Original**
 
-Type | Filter | TRUTH.TOTAL | TRUTH.TP | TRUTH.FN | QUERY.TOTAL | QUERY.FP | QUERY.UNK | FP.gt | FP.al | METRIC.Recall | METRIC.Precision | METRIC.Frac_NA | METRIC.F1_Score
-INDEL | ALL | 1875 | 1568 | 307 | 2012 | 202 | 237 | 65 | 46 | 0.836267 | 0.886197 | 0.117793 | 0.860508
-INDEL | PASS | 1875 | 1498 | 377 | 1788 | 97 | 190 | 37 | 17 | 0.798933 | 0.939299 | 0.106264 | 0.863449
-SNP | ALL | 36659 | 35529 | 1130 | 37531 | 625 | 1376 | 55 | 88 | 0.969175 | 0.982713 | 0.036663 | 0.975897
-SNP | PASS | 36659 | 35485 | 1174 | 37138 | 376 | 1277 | 55 | 39 | 0.967975 | 0.989515 | 0.034385 | 0.978627
+|Type | Filter | TRUTH.TOTAL | TRUTH.TP | TRUTH.FN | QUERY.TOTAL | QUERY.FP | QUERY.UNK | FP.gt | FP.al | METRIC.Recall | METRIC.Precision | METRIC.Frac_NA | METRIC.F1_Score
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
+|INDEL | ALL | 1875 | 1568 | 307 | 2012 | 202 | 237 | 65 | 46 | 0.836267 | 0.886197 | 0.117793 | 0.860508
+|INDEL | PASS | 1875 | 1498 | 377 | 1788 | 97 | 190 | 37 | 17 | 0.798933 | 0.939299 | 0.106264 | 0.863449
+|SNP | ALL | 36659 | 35529 | 1130 | 37531 | 625 | 1376 | 55 | 88 | 0.969175 | 0.982713 | 0.036663 | 0.975897
+|SNP | PASS | 36659 | 35485 | 1174 | 37138 | 376 | 1277 | 55 | 39 | 0.967975 | 0.989515 | 0.034385 | 0.978627
 
 **AdaptiveGT**
 
-Type | Filter | TRUTH.TOTAL | TRUTH.TP | TRUTH.FN | QUERY.TOTAL | QUERY.FP | QUERY.UNK | FP.gt | FP.al | METRIC.Recall | METRIC.Precision | METRIC.Frac_NA | METRIC.F1_Score
-INDEL | ALL | 1875 | 1579 | 296 | 2048 | 210 | 250 | 71 | 56 | 0.842133 | 0.883204 | 0.12207 | 0.86218
-INDEL | PASS | 1875 | 1498 | 377 | 1818 | 109 | 204 | 44 | 26 | 0.798933 | 0.932466 | 0.112211 | 0.86055
-SNP | ALL | 36659 | 35524 | 1135 | 37471 | 568 | 1378 | 55 | 94 | 0.969039 | 0.984263 | 0.036775 | 0.976592
-SNP | PASS | 36659 | 35481 | 1178 | 37105 | 346 | 1277 | 55 | 41 | 0.967866 | 0.990343 | 0.034416 | 0.978975
+|Type | Filter | TRUTH.TOTAL | TRUTH.TP | TRUTH.FN | QUERY.TOTAL | QUERY.FP | QUERY.UNK | FP.gt | FP.al | METRIC.Recall | METRIC.Precision | METRIC.Frac_NA | METRIC.F1_Score
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
+|INDEL | ALL | 1875 | 1579 | 296 | 2048 | 210 | 250 | 71 | 56 | 0.842133 | 0.883204 | 0.12207 | 0.86218
+|INDEL | PASS | 1875 | 1498 | 377 | 1818 | 109 | 204 | 44 | 26 | 0.798933 | 0.932466 | 0.112211 | 0.86055
+|SNP | ALL | 36659 | 35524 | 1135 | 37471 | 568 | 1378 | 55 | 94 | 0.969039 | 0.984263 | 0.036775 | 0.976592
+|SNP | PASS | 36659 | 35481 | 1178 | 37105 | 346 | 1277 | 55 | 41 | 0.967866 | 0.990343 | 0.034416 | 0.978975
 
 ### Limitations
 The current model only accounts for variation from sampling.  One of the reasons for that is that other sources of variation may differ between samples.  For example, variation may come from library preparation method, sequencing platform, different tissues, etc.  Currently, for samples with total read depth > 1000, it is down-sampled to 1000 so that we can have finite probabilities (within machine precision) using the binomial or multinomial distribution.  This brings the variance expected to be more in line with the actual variance.
