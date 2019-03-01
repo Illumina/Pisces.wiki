@@ -10,7 +10,8 @@ Format: GeminiMulti.dll [-options]
 
 Example: 
 
-dotnet GeminiMulti.dll -bam <bam path> -genome <genome path> -samtools <samtools path> --outFolder <output path> -nu
+`dotnet GeminiMulti.dll -bam <bam path> -genome <genome path> -samtools <samtools path> --outFolder <output path> -numProcesses 10`
+
 
 #### Required Arguments
 
