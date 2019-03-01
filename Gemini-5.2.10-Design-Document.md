@@ -1,10 +1,7 @@
 ## Overview
 Essentially, Gemini takes in a messy bam, and returns an error-corrected variant-calling-ready bam, simultaneously doing the jobs of read-stitching and indel realigning.  When reads are trivially stitchable (compatible cigar string), it stitches. When reads disagree, it attempts indel realignment with the help of the mate. Gemini has numerous tricks up its sleeve to reconstruct alignments, which we describe in more detail below. Note that GeminiMulti is the multiprocess wrapper for Gemini.  Customers (internal and external) should use GeminiMulti.dll instead of calling Gemini.dll directly. (Gemini.dll as a single process is for debugging only). Gemini wraps Samtools to do sorting and indexing of the output bam.
 
-Configuration
-Gemini supports configuration of parameters so that its behavior can be fine tuned depending on the application context.
-
-Currently, when using Gemini to do stitching, please make sure to set  -UseStitchedXD to true for Pisces, so Pisces knows to expect stitched directions in the reads. (Defaults may change, we are currently testing to see if this improves performance)
+_Maximizing stitching benefits using Pisces:_  Pisces uses the XD tags outputted by read stitching in Gemini (and formerly Stitcher) to assess per-base directional support. Currently, when using Gemini to do stitching, please make sure to set  -UseStitchedXD to true for Pisces, so Pisces knows to expect stitched directions in the reads. (Defaults may change, we are currently testing to see if this improves performance)
 
 ### Configuration
 Gemini shall accept command line arguments as a whitespace-separated list of name and value pairs.  For example:
